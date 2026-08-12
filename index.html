@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoRaiDee Film</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-logo">
+      <img src="logo.png" alt="DoRaiDee Film Logo" id="site-logo" />
+    </div>
+  </header>
+  <section class="controls">
+    <select id="genre-select"><option value="">ทั้งหมด (Genre)</option></select>
+    <input type="text" id="similar-to" placeholder="คล้ายกับ..." />
+    <input type="number" id="year-from" placeholder="ปีจาก" min="1900" max="2100" />
+    <input type="number" id="year-to" placeholder="ปีถึง" min="1900" max="2100" />
+    <button id="search-btn">ค้นหา</button>
+  </section>
+  <main id="results" class="grid"></main>
+  <nav class="pagination" id="pagination"></nav>
+   <div id="movie-modal" class="modal hidden">
+     <div class="modal-content">
+       <button class="modal-close" aria-label="Close">&times;</button>
+       <div id="modal-body"></div>
+     </div>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>
